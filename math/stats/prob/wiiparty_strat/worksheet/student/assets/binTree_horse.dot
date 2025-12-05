@@ -1,0 +1,48 @@
+digraph {
+  a0 [label = "1"]
+  a1 [label = ""]
+  b1 [label = ""]
+  a2 [label = ""]
+  b2 [label = ""]
+  c2 [label = ""]
+  d2 [label = ""]
+  a3 [label = ""]
+  b3 [label = ""]
+  c3 [label = ""]
+  d3 [label = ""]
+  e3 [label = ""]
+  f3 [label = ""]
+  g3 [label = ""]
+  h3 [label = ""]
+  a4 [label = ""]
+  b4 [label = ""]
+  c4 [label = ""]
+  d4 [label = ""]
+  e4 [label = ""]
+  f4 [label = ""]
+  g4 [label = ""]
+  h4 [label = ""]
+  i4 [label = ""]
+  j4 [label = ""]
+  k4 [label = ""]
+  l4 [label = ""]
+  m4 [label = ""]
+  n4 [label = ""]
+  o4 [label = ""]
+  p4 [label = ""]
+  a0 -> {a1,b1}
+  a1 -> {a2,b2}
+  b1 -> {c2,d2}
+  a2 -> {a3,b3}
+  b2 -> {c3,d3}
+  c2 -> {e3,f3}
+  d2 -> {g3,h3}
+  a3 -> {a4,b4}
+  b3 -> {c4,d4}
+  c3 -> {e4,f4}
+  d3 -> {g4,h4}
+  e3 -> {i4,j4}
+  f3 -> {k4,l4}
+  g3 -> {m4,n4}
+  h3 -> {o4,p4}
+}

@@ -1,0 +1,315 @@
+\documentclass[a4paper]{article}
+
+\usepackage{pdfpages}
+\usepackage{xcolor}
+
+\title{Wii Party Game Strategy Assignment}
+\author{Nathan Harris}
+\date{December 5\textsuperscript{th}, 2025}
+
+\begin{document}
+\maketitle
+
+\section*{Sceanario}
+
+You and your two friends are playing \textsl{Wii Party} for the Nintendo Wii
+with a fourth computer player. The computer player lands on a 1-vs-3 space 
+which happens to come up with the minigame \textsl{Hide-and-Peek}. The 
+minigame involves you and your friends playing as the hiders where each of you
+pick 1 place to hide out of 7 possible locations: tube, playground, igloo, 
+statue, boat, plane, and horse swings. The other person (the computer in this 
+case) plays as the seeker and must find every person within five guesses to win 
+otherwise the seeker loses. All of the locations are treated likely equally 
+except the horse swings such that if the horse swings is picked then the 
+hider's avatar (mii) is in plain sight behind the horse swings and the 
+computer will use it's first guess on the horse swings. Once a location has 
+been guessed, it can not be guessed again.
+
+\vspace{10pt}
+
+One of your friends (Tom) suggests that one of you should pick the horse 
+swings. Another friend (Jim) says that will help the computer win because 
+the computer is guaranteed to pick the horse swings leaving the seeker with
+fewer hiders to find. Tom asserts that one of them picking the horse swings 
+makes it more likely for the hiders to win. Tom picks the horse swings while 
+the other two pick one of the other 6 locations. The computer finds them all 
+and the computer wins the minigame. Jim bursts out: ``I told you so!'' and 
+Tom reasons saying in the long run it's better to have one person choose the 
+horse swings. Let's find out if Tom is right.
+
+\section*{No Horse Swings Strategy}
+
+Suppose that each of the 3 hiders pick a different location from each other 
+that is \textbf{NOT} the horse swings (meaning the computer will never pick 
+the horse swings).
+
+\subsection*{Problem Setup Tree Diagram}
+
+To help understand this question, we will be using a probability tree 
+diagram provided on the last pages. The probability tree diagram helps map 
+out every possible combination
+as a sequence of outcomes. Each circle is called a \textsl{node} and 
+represents an outcome that has occurred. The first circle is called the root.
+The lines in-between the nodes are called branches and indicate the sequence of 
+outcomes that have occurred with the probability for each outcome next to the 
+branch.
+
+\vspace{10pt}
+
+Because the computer makes 5 decision where which decision has two outcomes 
+(no one is hiding in the guessed location, a person is hiding in a guessed
+location) then there are at most $2\times2\times2\times2\times2=2^5=32$ 
+combined outcomes (note some of these outcomes may not be possible which can
+be ignored). To help reduce the work, the probability tree diagram has been split
+into two probability tree diagrams: One of the trees has a 0 in the first node 
+(meaning that the first computer guess had 0 hiders at the guessed location) while 
+the other tree has a 1 in the first node (meaning that the first computer guess 
+had 1 hider at the guessed location). Notice that the probability of this 
+happening in either case is 0.50 (there are 3 hiders and 6 possible locations
+so the probability of finding someone is 3/6=0.50 and there are 3 locations 
+without hiders and there are 6 possible locations so the probability of not
+finding someone is 3/6=0.50). You will work with partner where one of you will 
+fill out the probability tree diagram when the computer's first guess reveals 
+0 hider whereas your partner will fill out the probability tree diagram when 
+the computer's first guess reveals 1 hiders. Before working separately, work
+together on the first case where the computers guess has no hiders when possible
+which the following questions will help guide you through the process and 
+reasoning behind the tree diagram. 
+
+\begin{enumerate}  
+  \item When the computer picks a location that hasn't been picked by any
+    hiders, how many hiders are there at that location?
+    
+\vspace{20pt}
+
+  \item When the computer picks a location that has been picked by a hider,
+    how many hiders are there at that location? (Remember that no hiders share 
+    the same location in this particular example).
+
+\vspace{20pt}
+
+  \item Each circle of the diagram is a node which represents an outcome of 
+    the computer making a guess. For example, the first two circles are the possible 
+    outcomes that can occur if the computer only makes one guess which has two
+    outcomes: the location guessed has no hiders or the location guessed has 
+    a hider. Fill out the tree diagram for the possibilities on the second, 
+    third, fourth, fifth guesses. For consistency, I recommend putting 
+    the outcome of a hider found on the left and no hiders found on the right
+    for each decision.
+
+\vspace{20pt}
+
+  \item Because we have assume that the first guess has occurred (we're using
+    the probability tree diagram where the first guess outcome has no hiders)
+    how many locations can the computer pick (remember, if no one hides at the 
+    horse swings, it will never be picked. Additionally, if a location has
+    already been guessed then it can't be guessed again)? How many hiders are 
+    still hiding?
+
+\vspace{20pt}
+
+  \item Suppose the computer makes it's second guess and that the computer
+    guesses a location where no one is hiding. What is the probability of 
+    that occurring (number of locations without hiders divided by total 
+    possible locations)? Write the probability next to the corresponding 
+    branch. After the guess, how many possible locations are there and how 
+    many people are remaining?
+
+\vspace{20pt}
+
+  \item On the computer's third guess, the computer guesses a location where
+    no one is hiding. What is the probability of that occurring? Write the
+    probability next to the corresponding branch. After the guess, how many 
+    possible locations are there and how many people are remaining?
+
+\vspace{20pt}
+
+  \item Is it possible for the computer to guess a location with no hiders on 
+    the fourth guess? What does this mean the fourth and fifth guesses will be 
+    with their probabilities? What is the minimum number of hiders found?
+    What is the maximum number of hiders found?
+
+\vspace{20pt}
+
+  \item Any combination that contains more hiders than the maximum 
+    possible or any combination that contains less hiders than the minimum,
+    strike a line through or mark any branches whose outcome is not possible
+    to occur. If the computer finds three hiders before using all five guesses
+    make the remaining guesses be 0 hiders found with a probability of 100\%.
+
+\vspace{20pt}
+
+  \item Did the computer win the mini game for the first sequence? 
+    
+\vspace{20pt}
+
+  \item You and your partner should be able to fill out the probability tree
+    diagram for each sequence of outcomes (remember to always ask if the 
+    sequence is possible and mark it off the branch if it's not possible).
+    Once finished, come together for the last questions.
+
+  \item How many ways are there that the computer only finds two hiders?
+
+\vspace{20pt}
+
+  \item Multiple the number of ways that the computer finds only two hiders 
+    by the probability sequence of only two hiders being found (a.k.a multiple
+    each branch probability of each outcome for a sequence where the computer
+    only finds two hiders). This is the probability that the computer finds 
+    two of the three hiders and loses the mini game.
+
+\vspace{20pt}
+  
+  \item How many ways are there that the computer finds all three hiders?
+    Multiply the number of ways the computer finds all three hiders by
+    the probability sequence of all three hiders found. This is the 
+    probability that the computer finds all three hiders.
+
+\vspace{20pt}
+
+  \item If you add the probability for the computer finding all three hiders
+    and the probability for the computer finding only two hiders what is the
+    total probability? Does this make sense?
+
+\vspace{20pt}
+
+\end{enumerate}
+
+\section*{Horse Swings Strategy}
+
+Suppose that only one hider picks the horse swings (meaning the computer is 
+guaranteed to be pick the horse swings on it's first guess) and the other two 
+hiders pick a different location from each other.
+
+\subsection*{Problem Setup Tree Diagram}
+
+The setup will be very similar as not picking the horse swings strategy except
+that the computer will always use it's first guess on the horse swings and 
+as a result 1 hider is always guaranteed to be found (since at minimum, the
+computer will always find the hider behind the horse swings). How many guesses
+does the computer have left? How many hiders are left? How many locations can
+the computer pick from? Because the first decision has been made and the 
+outcome is always known to be 1 hider found, the probability tree diagram 
+given has root node as the outcome of the finding one person on the first 
+guess. What does this mean for the bottom half of the original root node? 
+Use the questions from the no horse swings strategy tree diagram to help you 
+fill out the probability tree.
+
+\vspace{20pt}
+
+Theoretically, is it better to have one hider pick the horse swings?
+
+\vspace{20pt}
+
+\section*{Simulation}
+
+Jim says that looks nice on paper but he's not convinced. Tom tells him that
+if they both played the same mini game over and over using their separate 
+strategies that he (Tom) would win more games. Jim says that would take forever to
+do and that he doesn't want to play the mini game over and over.
+
+Let's create a simulation of both strategies within CODAP that will show
+how often the computer wins. Here are some questions that can help you 
+set it up in CODAP.
+
+\begin{enumerate}
+  \item Do both these scenarios involve replacement (can the computer pick a 
+    location it has already picked?) or without replacement?
+
+\vspace{20pt}
+
+  \item In the no horse swings strategy, how many guesses will the computer
+    make? What does each guess represent?
+
+\vspace{20pt}
+
+  \item In the no horse swings strategy, how many locations can the computer
+    pick from? What value can a location hold? (i.e. what is the value for
+    no one at that location and what is the value that someone is hiding at
+    that location)?
+
+\vspace{20pt}
+
+  \item In the no horse swings strategy, how many of the locations will not
+    have anyone hiding? How many of the locations will have someone hiding
+    in that location?
+
+\vspace{20pt}
+
+  \item The mixer will provide data for each game. If we simulate the no horse
+    swings strategy then the computer will pick 5 of the 6 locations; for
+    example, it's possible the output for one game/sample is 0 1 0 1 0.
+    Generate many games of this occurring with the previous questions. This
+    should create a table with each game outcome.
+
+\vspace{20pt}
+
+  \item What is the condition for the computer to win? What does the sum of 
+    all the guessed locations by the computer represent?
+
+\vspace{20pt}
+
+  \item Create another column next to the sample column called ``compwin''
+    which determines whether the computer won the game or not. Let's suppose
+    that this formula is for the no horse swings strategy. To do this,
+    create a formula for ``compwin'' as the following: boolean(X = 3);
+    where X is the expression for the number of hiders found during the game
+    previously discussed. The boolean() function returns whether an expression
+    is true or false, hence boolean(X = 3) will return true if X (the number
+    of hiders found during the game) is 3 and false otherwise.
+
+\vspace{20pt}
+
+  \item Create another mixer item to simulate the horse swings strategy.
+
+  \item In the horse swings strategy, how many guesses will the computer
+    make (Assuming that the computer has already guessed the horse swings)?
+
+\vspace{20pt}
+
+  \item In the horse swings strategy, how many locations can the computer
+    pick from?
+
+\vspace{20pt}
+
+  \item In the horse swings strategy, how many of the locations will not
+    have anyone hiding? How many of the locations will have someone hiding
+    in that location (remember that one hider is already found behind the
+    horse swings, how many riders remain)?
+
+\vspace{20pt}
+
+  \item How will the formula compare between the no horse swings strategy and 
+    horse swings strategy? Remember, we've already assumed one hider has been
+    found, so how many hiders need to be found for the computer to win?
+
+  \vspace{20pt}
+
+\end{enumerate}
+
+Does the simulation support the no horse swing strategy or the horse swing
+strategy? How close are the simulated probabilities to the calculated 
+theoretical probabilities?
+
+  \vspace{20pt}
+
+\section*{Explore}
+
+Originally, we said that each hider picks a different location from each other
+but the \textsl{Hide-and-Peek} game allows multiple hiders to be in the same location.
+This means that a location could have no hiders, 1 hider, 2 hiders, or 3 
+hiders (a.k.a everyone picked the same spot). Adjust your simulation to show
+what would happen if no one picked the horse swings but 2 hiders picked the
+same location and the other hider picked a different location. What about
+when all hiders pick the same location? Do you think all hiders should pick
+the same location? Why or why not?
+
+  \vspace{20pt}
+
+\includepdf[angle=90]{./assets/binTree_nohorseNF.pdf}
+
+\includepdf[angle=90]{./assets/binTree_nohorseF.pdf}
+
+\includepdf[angle=90]{./assets/binTree_horse.pdf}
+
+\end{document}
